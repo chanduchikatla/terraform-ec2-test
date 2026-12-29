@@ -9,7 +9,7 @@ terraform {
     # remote state storage location
     backend "s3" {
         bucket          =   "remote-state-practice-90s"
-        key             =   "ec2-test-tf.state"
+        key             =   "ec2-test.tfstate"
         region          =   "us-east-1"
         encrypt         =   true
         use_lockfile    =   true 
